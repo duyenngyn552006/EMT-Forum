@@ -41,7 +41,7 @@
         content: "";
         position: absolute;
         inset: 0;
-        background-image: url('{% static "img/banners/banner-forum.jpg" %}');
+        background-image: var(--auth-banner-bg, none);
         background-size: cover;
         background-position: center;
         opacity: 0.18;
@@ -432,7 +432,7 @@
 {% block content %}
 <div class="auth-split-wrapper">
     {# Nửa trái: Banner & Khẩu hiệu Khoa TMĐT #}
-    <div class="auth-split-banner">
+    <div class="auth-split-banner" style="--auth-banner-bg: url('{% static "img/banners/banner-forum.jpg" %}');">
         <div class="auth-banner-content">
             <div class="auth-banner-badge">
                 <span class="dot"></span>

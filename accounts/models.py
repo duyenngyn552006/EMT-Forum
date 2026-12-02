@@ -62,8 +62,6 @@ class User(AbstractUser):
     locked_reason = models.TextField(blank=True)
     locked_at = models.DateTimeField(null=True, blank=True)
 
-    # Khong them created_at rieng - date_joined co san cua AbstractUser da giu dung vai
-    # tro do roi, them created_at se bi trung lap.
     updated_at = models.DateTimeField(auto_now=True)
 
     USERNAME_FIELD = "email"

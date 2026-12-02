@@ -219,8 +219,8 @@ class DocumentLink(models.Model):
 
 
 # Don tep tren o dia khi xoa tai lieu (ke ca xoa day chuyen theo bai) hoac thay tep moi khi sua
-from django.db.models.signals import post_delete, pre_save  # noqa: E402
-from django.dispatch import receiver  # noqa: E402
+from django.db.models.signals import post_delete, pre_save
+from django.dispatch import receiver
 
 
 @receiver(post_delete, sender=DocumentLink)
